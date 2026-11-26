@@ -57,6 +57,7 @@ www.zhihu.com##.Pc-word
 www.zhihu.com##div.Pc-word-new
 
 ! 首頁淨化
+www.zhihu.com##div.HotSearchCard
 www.zhihu.com##.KfeCollection-CreateSaltCard
 www.zhihu.com##.css-173vipd
 www.zhihu.com##.css-9cqq7d
